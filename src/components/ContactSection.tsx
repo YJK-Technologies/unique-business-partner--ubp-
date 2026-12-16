@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { CheckCircle2, Mail, Phone, Send } from 'lucide-react';
-import { CONTACT_CONTENT, SERVICES_CONTENT, WHY_UBP_CONTENT } from '../data/ubpContent';
+import { CONTACT_CONTENT, SERVICES_CONTENT, WHY_Ubp_CONTENT } from '../data/UbpContent';
 
 interface ContactSectionProps {
   preselectedService?: string;
@@ -23,7 +23,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
     email: '',
     phone: '',
     service: preselectedService || SERVICES_CONTENT[0].title,
-    engagementModel: WHY_UBP_CONTENT.deliveryModel.models[0].name,
+    engagementModel: WHY_Ubp_CONTENT.deliveryModel.models[0].name,
     message: '',
   });
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
@@ -73,7 +73,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
           <div className="lg:col-span-5 space-y-8">
             <div className="space-y-4">
               <p className="text-xs font-semibold tracking-wider text-blue-300">
-                Partner With UBP
+                Partner With Ubp
               </p>
               <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-white text-balance leading-tight">
                 {CONTACT_CONTENT.quote}
@@ -143,7 +143,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                   <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
                     <a
                       href={`mailto:${CONTACT_CONTENT.email}?subject=${encodeURIComponent(
-                        `UBP Consultation Request: ${form.service} (${form.company})`
+                        `Ubp Consultation Request: ${form.service} (${form.company})`
                       )}&body=${encodeURIComponent(
                         `Name: ${form.fullName}\nCompany: ${form.company}\nEmail: ${form.email}\nPhone: ${form.phone}\nService Vertical: ${form.service}\nEngagement Model: ${form.engagementModel}\n\nRequirements:\n${form.message}`
                       )}`}
@@ -177,11 +177,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label htmlFor="ubp-name" className="block text-sm font-medium text-slate-700 mb-1.5">
+                      <label htmlFor="Ubp-name" className="block text-sm font-medium text-slate-700 mb-1.5">
                         Full Name
                       </label>
                       <input
-                        id="ubp-name"
+                        id="Ubp-name"
                         type="text"
                         value={form.fullName}
                         onChange={(e) => setForm({ ...form, fullName: e.target.value })}
@@ -194,11 +194,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                     </div>
 
                     <div>
-                      <label htmlFor="ubp-company" className="block text-sm font-medium text-slate-700 mb-1.5">
+                      <label htmlFor="Ubp-company" className="block text-sm font-medium text-slate-700 mb-1.5">
                         Organization Name
                       </label>
                       <input
-                        id="ubp-company"
+                        id="Ubp-company"
                         type="text"
                         value={form.company}
                         onChange={(e) => setForm({ ...form, company: e.target.value })}
@@ -211,11 +211,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                     </div>
 
                     <div>
-                      <label htmlFor="ubp-email" className="block text-sm font-medium text-slate-700 mb-1.5">
+                      <label htmlFor="Ubp-email" className="block text-sm font-medium text-slate-700 mb-1.5">
                         Work Email
                       </label>
                       <input
-                        id="ubp-email"
+                        id="Ubp-email"
                         type="email"
                         value={form.email}
                         onChange={(e) => setForm({ ...form, email: e.target.value })}
@@ -228,11 +228,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                     </div>
 
                     <div>
-                      <label htmlFor="ubp-phone" className="block text-sm font-medium text-slate-700 mb-1.5">
+                      <label htmlFor="Ubp-phone" className="block text-sm font-medium text-slate-700 mb-1.5">
                         Phone Number
                       </label>
                       <input
-                        id="ubp-phone"
+                        id="Ubp-phone"
                         type="tel"
                         value={form.phone}
                         onChange={(e) => setForm({ ...form, phone: e.target.value })}
@@ -245,11 +245,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                     </div>
 
                     <div>
-                      <label htmlFor="ubp-service" className="block text-sm font-medium text-slate-700 mb-1.5">
+                      <label htmlFor="Ubp-service" className="block text-sm font-medium text-slate-700 mb-1.5">
                         Primary Service Vertical
                       </label>
                       <select
-                        id="ubp-service"
+                        id="Ubp-service"
                         value={form.service}
                         onChange={(e) => setForm({ ...form, service: e.target.value })}
                         className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none"
@@ -266,16 +266,16 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                     </div>
 
                     <div>
-                      <label htmlFor="ubp-model" className="block text-sm font-medium text-slate-700 mb-1.5">
+                      <label htmlFor="Ubp-model" className="block text-sm font-medium text-slate-700 mb-1.5">
                         Engagement Model
                       </label>
                       <select
-                        id="ubp-model"
+                        id="Ubp-model"
                         value={form.engagementModel}
                         onChange={(e) => setForm({ ...form, engagementModel: e.target.value })}
                         className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-700 focus:outline-none"
                       >
-                        {WHY_UBP_CONTENT.deliveryModel.models.map((m) => (
+                        {WHY_Ubp_CONTENT.deliveryModel.models.map((m) => (
                           <option key={m.name} value={m.name}>
                             {m.name} — {m.description}
                           </option>
@@ -285,11 +285,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                   </div>
 
                   <div>
-                    <label htmlFor="ubp-message" className="block text-sm font-medium text-slate-700 mb-1.5">
+                    <label htmlFor="Ubp-message" className="block text-sm font-medium text-slate-700 mb-1.5">
                       Scope & Operational Requirements
                     </label>
                     <textarea
-                      id="ubp-message"
+                      id="Ubp-message"
                       rows={3}
                       value={form.message}
                       onChange={(e) => setForm({ ...form, message: e.target.value })}

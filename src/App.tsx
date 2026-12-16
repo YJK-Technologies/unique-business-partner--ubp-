@@ -8,13 +8,13 @@ import { DetailView } from './components/DetailView';
 import { Footer } from './components/Footer';
 import { Navbar, NavSectionId } from './components/Navbar';
 import { OverviewPage } from './components/OverviewPage';
-import { ViewId } from './data/ubpContent';
+import { ViewId } from './data/UbpContent';
 
 const SECTION_IDS: NavSectionId[] = [
   'home',
   'about',
   'vision-mission',
-  'why-ubp',
+  'why-Ubp',
   'services',
   'contact',
 ];
@@ -22,7 +22,7 @@ const SECTION_IDS: NavSectionId[] = [
 const DETAIL_VIEWS: ViewId[] = [
   'about',
   'vision-mission',
-  'why-ubp',
+  'why-Ubp',
   'hr-management',
   'admin-management',
   'finance-accounts',

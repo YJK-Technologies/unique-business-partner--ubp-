@@ -1,5 +1,5 @@
 import React from 'react';
-import { CONTACT_CONTENT, SERVICES_CONTENT, ViewId } from '../data/ubpContent';
+import { CONTACT_CONTENT, SERVICES_CONTENT, ViewId } from '../data/UbpContent';
 import { NavSectionId } from './Navbar';
 import { UbpLogo } from './UbpLogo';
 
@@ -58,10 +58,10 @@ export const Footer: React.FC<FooterProps> = ({
               <li>
                 <button
                   type="button"
-                  onClick={() => onOpenDetailView('why-ubp')}
+                  onClick={() => onOpenDetailView('why-Ubp')}
                   className="hover:text-white transition-colors cursor-pointer"
                 >
-                  Why UBP
+                  Why Ubp
                 </button>
               </li>
             </ul>
@@ -114,7 +114,7 @@ export const Footer: React.FC<FooterProps> = ({
         </div>
 
         <div className="mt-10 border-t border-slate-800 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <p>© {new Date().getFullYear()} UNIQUE Business Partner (UBP). All rights reserved.</p>
+          <p>© {new Date().getFullYear()} UNIQUE business partner (Ubp). All rights reserved.</p>
           <p>24/7 Support · 360° Solutions</p>
         </div>
       </div>
