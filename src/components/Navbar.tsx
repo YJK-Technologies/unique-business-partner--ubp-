@@ -1,13 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
-import { SERVICES_CONTENT, ServiceId, ViewId } from '../data/ubpContent';
+import { SERVICES_CONTENT, ServiceId, ViewId } from '../data/UbpContent';
 import { UbpLogo } from './UbpLogo';
 
 export type NavSectionId =
   | 'home'
   | 'about'
   | 'vision-mission'
-  | 'why-ubp'
+  | 'why-Ubp'
   | 'services'
   | 'contact';
 
@@ -23,7 +23,7 @@ const NAV_ITEMS: { id: NavSectionId; label: string; detailView?: ViewId }[] = [
   { id: 'home', label: 'Home' },
   { id: 'about', label: 'About Us', detailView: 'about' },
   { id: 'vision-mission', label: 'Vision & Mission', detailView: 'vision-mission' },
-  { id: 'why-ubp', label: 'Why UBP', detailView: 'why-ubp' },
+  { id: 'why-Ubp', label: 'Why Ubp', detailView: 'why-Ubp' },
 ];
 
 export const Navbar: React.FC<NavbarProps> = ({

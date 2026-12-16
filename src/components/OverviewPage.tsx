@@ -20,8 +20,8 @@ import {
   ServiceId,
   VISION_MISSION_CONTENT,
   ViewId,
-  WHY_UBP_CONTENT,
-} from '../data/ubpContent';
+  WHY_Ubp_CONTENT,
+} from '../data/UbpContent';
 import { ContactSection } from './ContactSection';
 import { ResilientImage } from './ResilientImage';
 
@@ -353,7 +353,7 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({
       </section>
 
       {/* D. WHY UNIQUE BUSINESS PARTNER? */}
-      <section id="why-ubp" className="bg-white py-20 lg:py-24 border-b border-slate-200">
+      <section id="why-Ubp" className="bg-white py-20 lg:py-24 border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
             <div className="space-y-2 max-w-2xl">
@@ -361,12 +361,12 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({
                 Delivery, Pricing & Continuity
               </p>
               <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0B1F3A] text-balance">
-                {WHY_UBP_CONTENT.title}
+                {WHY_Ubp_CONTENT.title}
               </h2>
             </div>
             <button
               type="button"
-              onClick={() => onOpenDetailView('why-ubp')}
+              onClick={() => onOpenDetailView('why-Ubp')}
               className="inline-flex items-center gap-2 text-sm font-semibold text-blue-700 hover:text-[#0B1F3A] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
               <span>Explore Full Details</span>
@@ -388,7 +388,7 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({
                 Extension-Partner Philosophy
               </p>
               <p className="mt-1 font-display text-xl sm:text-2xl font-bold leading-snug">
-                {WHY_UBP_CONTENT.support247.tagline}
+                {WHY_Ubp_CONTENT.support247.tagline}
               </p>
             </div>
           </div>
@@ -399,14 +399,14 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({
             <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-6 sm:p-7 space-y-5">
               <div>
                 <h3 className="font-display text-xl font-bold text-[#0B1F3A]">
-                  {WHY_UBP_CONTENT.deliveryModel.title}
+                  {WHY_Ubp_CONTENT.deliveryModel.title}
                 </h3>
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                  {WHY_UBP_CONTENT.deliveryModel.intro}
+                  {WHY_Ubp_CONTENT.deliveryModel.intro}
                 </p>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {WHY_UBP_CONTENT.deliveryModel.models.map((model) => (
+                {WHY_Ubp_CONTENT.deliveryModel.models.map((model) => (
                   <div key={model.name} className="rounded-lg border border-slate-200 bg-white p-4">
                     <p className="font-display text-sm font-bold text-[#0B1F3A]">
                       {model.name}
@@ -424,14 +424,14 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({
               <div className="space-y-4">
                 <div>
                   <h3 className="font-display text-xl font-bold text-[#0B1F3A]">
-                    {WHY_UBP_CONTENT.pricingApproach.title}
+                    {WHY_Ubp_CONTENT.pricingApproach.title}
                   </h3>
                   <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                    {WHY_UBP_CONTENT.pricingApproach.intro}
+                    {WHY_Ubp_CONTENT.pricingApproach.intro}
                   </p>
                 </div>
                 <ul className="space-y-2">
-                  {WHY_UBP_CONTENT.pricingApproach.factors.map((factor) => (
+                  {WHY_Ubp_CONTENT.pricingApproach.factors.map((factor) => (
                     <li key={factor} className="flex items-start gap-2.5 text-sm text-slate-700">
                       <Check className="mt-0.5 h-4 w-4 text-blue-700 shrink-0" />
                       <span>{factor}</span>
@@ -440,7 +440,7 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({
                 </ul>
               </div>
               <p className="border-t border-slate-200 pt-4 font-display text-sm font-bold text-[#0B1F3A]">
-                {WHY_UBP_CONTENT.pricingApproach.tagline}
+                {WHY_Ubp_CONTENT.pricingApproach.tagline}
               </p>
             </div>
 
@@ -453,14 +453,14 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({
                     <span className="text-xs font-semibold">Uninterrupted Continuity</span>
                   </div>
                   <h3 className="font-display text-xl font-bold text-[#0B1F3A]">
-                    {WHY_UBP_CONTENT.support247.title}
+                    {WHY_Ubp_CONTENT.support247.title}
                   </h3>
                   <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                    {WHY_UBP_CONTENT.support247.intro}
+                    {WHY_Ubp_CONTENT.support247.intro}
                   </p>
                 </div>
                 <ul className="space-y-2">
-                  {WHY_UBP_CONTENT.support247.pillars.map((pillar) => (
+                  {WHY_Ubp_CONTENT.support247.pillars.map((pillar) => (
                     <li key={pillar} className="flex items-start gap-2.5 text-sm text-slate-700">
                       <ShieldCheck className="mt-0.5 h-4 w-4 text-emerald-700 shrink-0" />
                       <span>{pillar}</span>
@@ -469,11 +469,11 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({
                 </ul>
               </div>
               <p className="border-t border-slate-200 pt-4 font-display text-sm font-bold text-[#0B1F3A]">
-                {WHY_UBP_CONTENT.support247.tagline}
+                {WHY_Ubp_CONTENT.support247.tagline}
               </p>
             </div>
 
-            {/* 4. Why UBP? */}
+            {/* 4. Why Ubp? */}
             <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-6 sm:p-7 space-y-4">
               <div>
                 <div className="flex items-center gap-2 text-blue-700 mb-1">
@@ -481,14 +481,14 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({
                   <span className="text-xs font-semibold">Partner Differentiators</span>
                 </div>
                 <h3 className="font-display text-xl font-bold text-[#0B1F3A]">
-                  {WHY_UBP_CONTENT.whyUbp.title}
+                  {WHY_Ubp_CONTENT.whyUbp.title}
                 </h3>
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                  {WHY_UBP_CONTENT.whyUbp.intro}
+                  {WHY_Ubp_CONTENT.whyUbp.intro}
                 </p>
               </div>
               <ul className="space-y-2.5">
-                {WHY_UBP_CONTENT.whyUbp.differentiators.map((diff) => (
+                {WHY_Ubp_CONTENT.whyUbp.differentiators.map((diff) => (
                   <li key={diff} className="flex items-start gap-2.5 text-sm font-medium text-slate-800">
                     <Check className="mt-0.5 h-4 w-4 text-emerald-700 shrink-0" />
                     <span>{diff}</span>

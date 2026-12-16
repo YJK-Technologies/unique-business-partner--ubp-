@@ -1,8 +1,8 @@
 /**
- * UNIQUE Business Partner (UBP) — Pure Vanilla JavaScript (Multi-Page + ScrollSpy)
+ * UNIQUE Business Partner (Ubp) — Pure Vanilla JavaScript (Multi-Page + ScrollSpy)
  * Handles:
  *  1. Navbar scroll state & responsive mobile menu toggler auto-close
- *  2. Automatic active link highlighting (Page URL on subpages + ScrollSpy on index.html)
+ *  2. Automatic active link highlighting (Page URL on sUbpages + ScrollSpy on index.html)
  *  3. Services page Bootstrap Nav-Tab hash activation, dropdown active sync & HR filtering
  *  4. Contact Enquiry Form pre-selection & Google Apps Script fetch() submission
  */
@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const navbar = document.getElementById('ubp-navbar');
   const navbarCollapseEl = document.getElementById('ubpNavbarNav');
   const navLinks = Array.from(document.querySelectorAll('#ubpNavbarNav .nav-link[data-page]'));
-  const dropdownItems = Array.from(document.querySelectorAll('.ubp-dropdown-menu .dropdown-item'));
+  const dropdownItems = Array.from(document.querySelectorAll('.Ubp-dropdown-menu .dropdown-item'));
 
   const enquiryForm = document.getElementById('ubp-enquiry-form');
   const submitBtn = document.getElementById('enquiry-submit-btn');
@@ -30,6 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'operations-management',
     'legal-consulting',
     'corporate-events',
+    'licence-compliance',
   ];
 
   function getCurrentPageFilename() {
@@ -242,7 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Dynamic Footer Year
-  const yearEl = document.getElementById('ubp-year');
+  const yearEl = document.getElementById('Ubp-year');
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
   }

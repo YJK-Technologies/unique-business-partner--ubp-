@@ -1,5 +1,5 @@
 /**
- * UNIQUE Business Partner (UBP) — Google Apps Script Backend
+ * UNIQUE Business Partner (Ubp) — Google Apps Script Backend
  *
  * SETUP INSTRUCTIONS:
  * 1. Create a Google Sheet for storing website enquiries.
@@ -45,7 +45,7 @@ function setupSheetHeaders() {
 }
 
 /**
- * Handles POST requests from the UBP website enquiry form (FormData).
+ * Handles POST requests from the Ubp website enquiry form (FormData).
  */
 function doPost(e) {
   const lock = LockService.getScriptLock();

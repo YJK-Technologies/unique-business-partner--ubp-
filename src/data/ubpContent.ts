@@ -2,7 +2,7 @@ export type ViewId =
   | 'overview'
   | 'about'
   | 'vision-mission'
-  | 'why-ubp'
+  | 'why-Ubp'
   | 'hr-management'
   | 'admin-management'
   | 'finance-accounts'
@@ -43,7 +43,7 @@ export interface ServiceVertical {
 
 export const IMAGES = {
   heroBoardroom: '/src/assets/images/hero_boardroom_1794977875356.jpg',
-  whyUbpSkyline: '/src/assets/images/why_ubp_skyline_1794977877147.jpg',
+  whyUbpSkyline: '/src/assets/images/why_Ubp_skyline_1794977877147.jpg',
   hrAdmin: '/src/assets/images/service_hr_admin_1794977900916.jpg',
   financeOps: '/src/assets/images/service_finance_ops_1794977878338.jpg',
   legalEvents: '/src/assets/images/service_legal_events_1794977878652.jpg',
@@ -62,11 +62,11 @@ export const HERO_CONTENT = {
 };
 
 export const ABOUT_CONTENT = {
-  title: 'About UNIQUE Business Partner (UBP)',
+  title: 'About UNIQUE Business Partner (Ubp)',
   overview:
-    'UNIQUE Business Partner (UBP) is an integrated business execution and operations partner supporting organizations from ground-level execution to leadership oversight. We bring structure, accountability, and continuity across critical business functions.',
+    'UNIQUE Business Partner (Ubp) is an integrated business execution and operations partner supporting organizations from ground-level execution to leadership oversight. We bring structure, accountability, and continuity across critical business functions.',
   scopeSummary:
-    'UBP operates across Human Resources, Finance & Accounts, Administration, Legal Services, Operations Management, and Corporate Events.',
+    'Ubp operates across Human Resources, Finance & Accounts, Administration, Legal Services, Operations Management, and Corporate Events.',
   operatingFunctions: [
     'Human Resources',
     'Finance & Accounts',
@@ -148,7 +148,7 @@ export const VISION_MISSION_CONTENT = {
   ],
 };
 
-export const WHY_UBP_CONTENT = {
+export const WHY_Ubp_CONTENT = {
   title: 'Why UNIQUE Business Partner?',
   deliveryModel: {
     title: 'Service Delivery Model',
@@ -197,7 +197,7 @@ export const WHY_UBP_CONTENT = {
     tagline: 'Your business never stops. Neither do we.',
   },
   whyUbp: {
-    title: 'Why UBP?',
+    title: 'Why Ubp?',
     intro: 'Organizations choose us because we operate as extension partners—',
     differentiators: [
       'Ownership-driven execution',
@@ -217,7 +217,7 @@ export const SERVICES_CONTENT: ServiceVertical[] = [
     shortTitle: 'HR Management',
     tagline: 'Workforce Optimization, Talent as a Service & Statutory Governance',
     intro:
-      'At UNIQUE Business Partner (UBP), we provide a full spectrum of HR Management solutions, meticulously designed to optimize workforce operations, enhance employee engagement, and ensure statutory compliance.',
+      'At UNIQUE Business Partner (Ubp), we provide a full spectrum of HR Management solutions, meticulously designed to optimize workforce operations, enhance employee engagement, and ensure statutory compliance.',
     image: IMAGES.hrAdmin,
     imageAlt: 'Executive HR strategy and workforce governance session',
     highlights: [
@@ -306,7 +306,7 @@ export const SERVICES_CONTENT: ServiceVertical[] = [
     shortTitle: 'Administration',
     tagline: 'Workplace Infrastructure, Vendor Control & Resource Optimization',
     intro:
-      'At UNIQUE Business Partner (UBP), we provide comprehensive Admin Management solutions to ensure seamless administration, operational efficiency, and resource optimization.',
+      'At UNIQUE Business Partner (Ubp), we provide comprehensive Admin Management solutions to ensure seamless administration, operational efficiency, and resource optimization.',
     image: IMAGES.hrAdmin,
     imageAlt: 'Modern administrative workplace facility and operations management',
     highlights: [
@@ -365,7 +365,7 @@ export const SERVICES_CONTENT: ServiceVertical[] = [
     shortTitle: 'Finance & Accounts',
     tagline: 'Bookkeeping, MIS Reporting, Direct/Indirect Tax & Financial Controls',
     intro:
-      'At UNIQUE Business Partner (UBP), we deliver structured Finance & Accounts Management covering daily accounting accuracy, taxation filings, working capital discipline, and audit readiness across Zoho Books, Tally ERP, GST, and Income Tax portals.',
+      'At UNIQUE Business Partner (Ubp), we deliver structured Finance & Accounts Management covering daily accounting accuracy, taxation filings, working capital discipline, and audit readiness across Zoho Books, Tally ERP, GST, and Income Tax portals.',
     image: IMAGES.financeOps,
     imageAlt: 'Financial governance, audit documentation, and accounting analytics',
     highlights: [
@@ -424,7 +424,7 @@ export const SERVICES_CONTENT: ServiceVertical[] = [
     shortTitle: 'Operations',
     tagline: 'Process Engineering, SOP Governance, Quality & Business Continuity',
     intro:
-      'At UNIQUE Business Partner (UBP), we provide comprehensive Operations Management solutions to enhance productivity, streamline processes, and ensure operational resilience.',
+      'At UNIQUE Business Partner (Ubp), we provide comprehensive Operations Management solutions to enhance productivity, streamline processes, and ensure operational resilience.',
     image: IMAGES.financeOps,
     imageAlt: 'Operations management workflow planning and enterprise audit',
     highlights: [
@@ -478,7 +478,7 @@ export const SERVICES_CONTENT: ServiceVertical[] = [
     shortTitle: 'Legal Services',
     tagline: 'Corporate Advisory, Contract Vetting, Labour Law & Regulatory Liaison',
     intro:
-      'At UNIQUE Business Partner (UBP), we provide expert Legal Consulting & Services tailored to ensure compliance, mitigate risks, and protect your business interests.',
+      'At UNIQUE Business Partner (Ubp), we provide expert Legal Consulting & Services tailored to ensure compliance, mitigate risks, and protect your business interests.',
     image: IMAGES.legalEvents,
     imageAlt: 'Corporate legal advisory, contract execution, and compliance governance',
     highlights: [
@@ -537,7 +537,7 @@ export const SERVICES_CONTENT: ServiceVertical[] = [
     shortTitle: 'Corporate Events',
     tagline: 'Conferences, Executive Town Halls, Workshops & End-to-End Execution',
     intro:
-      'At UNIQUE Business Partner (UBP), we provide professional Corporate Event Management solutions tailored to elevate your brand, engage your workforce, and create memorable experiences.',
+      'At UNIQUE Business Partner (Ubp), we provide professional Corporate Event Management solutions tailored to elevate your brand, engage your workforce, and create memorable experiences.',
     image: IMAGES.legalEvents,
     imageAlt: 'Corporate town hall summit and executive conference management',
     highlights: [
