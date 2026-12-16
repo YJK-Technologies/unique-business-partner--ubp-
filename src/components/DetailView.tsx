@@ -7,8 +7,8 @@ import {
   ServiceVertical,
   VISION_MISSION_CONTENT,
   ViewId,
-  WHY_UBP_CONTENT,
-} from '../data/ubpContent';
+  WHY_Ubp_CONTENT,
+} from '../data/UbpContent';
 import { ContactSection } from './ContactSection';
 import { ResilientImage } from './ResilientImage';
 
@@ -82,7 +82,7 @@ export const DetailView: React.FC<DetailViewProps> = ({
         <VisionMissionDetailSection onConsult={scrollToContact} />
       )}
 
-      {viewId === 'why-ubp' && (
+      {viewId === 'why-Ubp' && (
         <WhyUbpDetailSection onConsult={scrollToContact} />
       )}
 
@@ -274,7 +274,7 @@ const VisionMissionDetailSection: React.FC<{ onConsult: () => void }> = ({ onCon
               onClick={onConsult}
               className="inline-flex items-center gap-2 rounded-lg bg-[#0B1F3A] px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-800 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
-              <span>Align With UBP</span>
+              <span>Align With Ubp</span>
               <ArrowRight className="h-4 w-4" />
             </button>
           </div>
@@ -313,10 +313,10 @@ const WhyUbpDetailSection: React.FC<{ onConsult: () => void }> = ({ onConsult })
               Engagement Architecture
             </p>
             <h1 className="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-[#0B1F3A] text-balance">
-              {WHY_UBP_CONTENT.title}
+              {WHY_Ubp_CONTENT.title}
             </h1>
             <p className="text-base text-slate-600 leading-relaxed">
-              {WHY_UBP_CONTENT.deliveryModel.intro}
+              {WHY_Ubp_CONTENT.deliveryModel.intro}
             </p>
             <button
               type="button"
@@ -342,10 +342,10 @@ const WhyUbpDetailSection: React.FC<{ onConsult: () => void }> = ({ onConsult })
         {/* Service Delivery Models */}
         <div className="space-y-6">
           <h2 className="font-display text-2xl font-bold text-[#0B1F3A]">
-            {WHY_UBP_CONTENT.deliveryModel.title}
+            {WHY_Ubp_CONTENT.deliveryModel.title}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {WHY_UBP_CONTENT.deliveryModel.models.map((model, idx) => (
+            {WHY_Ubp_CONTENT.deliveryModel.models.map((model, idx) => (
               <div
                 key={model.name}
                 className="rounded-xl border border-slate-200 bg-white p-6 space-y-2"
@@ -364,17 +364,17 @@ const WhyUbpDetailSection: React.FC<{ onConsult: () => void }> = ({ onConsult })
           </div>
         </div>
 
-        {/* Pricing + 24/7 + Why UBP */}
+        {/* Pricing + 24/7 + Why Ubp */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           <div className="rounded-xl border border-slate-200 bg-white p-6 space-y-4">
             <h3 className="font-display text-xl font-bold text-[#0B1F3A]">
-              {WHY_UBP_CONTENT.pricingApproach.title}
+              {WHY_Ubp_CONTENT.pricingApproach.title}
             </h3>
             <p className="text-sm text-slate-600 leading-relaxed">
-              {WHY_UBP_CONTENT.pricingApproach.intro}
+              {WHY_Ubp_CONTENT.pricingApproach.intro}
             </p>
             <ul className="space-y-2">
-              {WHY_UBP_CONTENT.pricingApproach.factors.map((f) => (
+              {WHY_Ubp_CONTENT.pricingApproach.factors.map((f) => (
                 <li key={f} className="flex items-start gap-2 text-sm text-slate-700">
                   <Check className="mt-0.5 h-4 w-4 text-blue-700 shrink-0" />
                   <span>{f}</span>
@@ -382,7 +382,7 @@ const WhyUbpDetailSection: React.FC<{ onConsult: () => void }> = ({ onConsult })
               ))}
             </ul>
             <p className="border-t border-slate-100 pt-3 text-sm font-bold text-[#0B1F3A]">
-              {WHY_UBP_CONTENT.pricingApproach.tagline}
+              {WHY_Ubp_CONTENT.pricingApproach.tagline}
             </p>
           </div>
 
@@ -392,13 +392,13 @@ const WhyUbpDetailSection: React.FC<{ onConsult: () => void }> = ({ onConsult })
               <span className="text-xs font-semibold">Continuous Ownership</span>
             </div>
             <h3 className="font-display text-xl font-bold text-[#0B1F3A]">
-              {WHY_UBP_CONTENT.support247.title}
+              {WHY_Ubp_CONTENT.support247.title}
             </h3>
             <p className="text-sm text-slate-600 leading-relaxed">
-              {WHY_UBP_CONTENT.support247.intro}
+              {WHY_Ubp_CONTENT.support247.intro}
             </p>
             <ul className="space-y-2">
-              {WHY_UBP_CONTENT.support247.pillars.map((p) => (
+              {WHY_Ubp_CONTENT.support247.pillars.map((p) => (
                 <li key={p} className="flex items-start gap-2 text-sm text-slate-700">
                   <ShieldCheck className="mt-0.5 h-4 w-4 text-emerald-700 shrink-0" />
                   <span>{p}</span>
@@ -406,19 +406,19 @@ const WhyUbpDetailSection: React.FC<{ onConsult: () => void }> = ({ onConsult })
               ))}
             </ul>
             <p className="border-t border-slate-100 pt-3 text-sm font-bold text-[#0B1F3A]">
-              {WHY_UBP_CONTENT.support247.tagline}
+              {WHY_Ubp_CONTENT.support247.tagline}
             </p>
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-white p-6 space-y-4">
             <h3 className="font-display text-xl font-bold text-[#0B1F3A]">
-              {WHY_UBP_CONTENT.whyUbp.title}
+              {WHY_Ubp_CONTENT.whyUbp.title}
             </h3>
             <p className="text-sm text-slate-600 leading-relaxed">
-              {WHY_UBP_CONTENT.whyUbp.intro}
+              {WHY_Ubp_CONTENT.whyUbp.intro}
             </p>
             <ul className="space-y-2.5">
-              {WHY_UBP_CONTENT.whyUbp.differentiators.map((d) => (
+              {WHY_Ubp_CONTENT.whyUbp.differentiators.map((d) => (
                 <li key={d} className="flex items-start gap-2 text-sm font-medium text-slate-800">
                   <Check className="mt-0.5 h-4 w-4 text-emerald-700 shrink-0" />
                   <span>{d}</span>

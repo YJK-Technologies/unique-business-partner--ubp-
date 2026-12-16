@@ -45,7 +45,7 @@ export default defineConfig(() => {
           main: path.resolve(rootDir, 'index.html'),
           about: path.resolve(rootDir, 'about.html'),
           'vision-mission': path.resolve(rootDir, 'vision-mission.html'),
-          'why-ubp': path.resolve(rootDir, 'why-ubp.html'),
+          'why-Ubp': path.resolve(rootDir, 'why-ubp.html'),
           services: path.resolve(rootDir, 'services.html'),
         },
       },
