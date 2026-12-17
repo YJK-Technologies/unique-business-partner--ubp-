@@ -266,7 +266,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!submitBtn || !submitBtnLabel || !submitBtnSpinner) return;
     submitBtn.disabled = isLoading;
     submitBtnSpinner.classList.toggle('d-none', !isLoading);
-    submitBtnLabel.textContent = isLoading ? 'Submitting Enquiry...' : 'Request Consultation';
+    submitBtnLabel.textContent = isLoading ? 'Submitting Enquiry...' : 'Request Business Enquiry';
   }
 
   if (enquiryForm) {
@@ -317,7 +317,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         showFormAlert(
           'success',
-          'Consultation Enquiry Submitted Successfully',
+          'Business Enquiry Submitted Successfully',
           'Thank you for contacting UNIQUE Business Partner. Our operations leadership team has received your enquiry and will respond shortly.'
         );
         enquiryForm.reset();
